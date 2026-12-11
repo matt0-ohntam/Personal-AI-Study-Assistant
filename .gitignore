@@ -1,0 +1,45 @@
+# ==========================================================
+# ROOT .GITIGNORE - PERSONAL AI STUDY ASSISTANT
+# ==========================================================
+
+# IDE & OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local notes & reference materials
+Promt.md
+docs/reference/
+
+# Secrets & Environment files (NEVER COMMIT)
+.env
+.env.*
+!.env.example
+**/local.properties
+*.jks
+*.keystore
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+*.db
+*.db-journal
+*.sqlite3
+backend/storage/uploads/*
+!backend/storage/uploads/.gitkeep
+backend/storage/vectordb/*
+!backend/storage/vectordb/.gitkeep
+
+# Android / Gradle
+.gradle/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/

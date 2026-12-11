@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI Study Assistant</string>
+    <string name="app_full_name">Personal AI Study Assistant</string>
+    <string name="app_subtitle">Trợ lý ôn thi thông minh trên tài liệu cá nhân – Mobile RAG</string>
+    <string name="splash_loading">Đang khởi tạo không gian học tập…</string>
+
+    <!-- Auth -->
+    <string name="login_title">Đăng nhập</string>
+    <string name="login_subtitle">Đăng nhập để đồng bộ môn học, tài liệu và tiến độ ôn thi</string>
+    <string name="register_title">Tạo tài khoản mới</string>
+    <string name="register_subtitle">Bắt đầu xây dựng kho tri thức ôn thi cá nhân của bạn</string>
+    <string name="hint_full_name">Họ và tên</string>
+    <string name="hint_email">Địa chỉ Email</string>
+    <string name="hint_password">Mật khẩu (tối thiểu 6 ký tự)</string>
+    <string name="hint_confirm_password">Nhập lại mật khẩu</string>
+    <string name="remember_session">Duy trì đăng nhập trên thiết bị này</string>
+    <string name="btn_login">Đăng nhập</string>
+    <string name="btn_register">Đăng ký tài khoản</string>
+    <string name="btn_offline_mode">Tiếp tục ở chế độ Ngoại tuyến (Cục bộ)</string>
+    <string name="btn_go_to_register">Chưa có tài khoản? Đăng ký ngay</string>
+    <string name="btn_go_to_login">Đã có tài khoản? Quay lại Đăng nhập</string>
+    <string name="btn_config_server">Cấu hình Backend API URL</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_documents">Tài liệu</string>
+    <string name="nav_chat">AI Chat</string>
+    <string name="nav_study">Ôn tập</string>
+    <string name="nav_profile">Cá nhân</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_greeting_prefix">Xin chào, </string>
+    <string name="dashboard_overview_title">Tổng quan học tập thực tế</string>
+    <string name="stat_subjects">Môn học</string>
+    <string name="stat_documents">Tài liệu</string>
+    <string name="stat_exams">Bài thi</string>
+    <string name="stat_avg_score">Điểm TB</string>
+    <string name="dashboard_quick_actions">Lối tắt chức năng</string>
+    <string name="action_manage_subjects">Quản lý Môn học</string>
+    <string name="action_upload_doc">Tải lên Tài liệu</string>
+    <string name="action_ask_ai">Hỏi đáp AI RAG</string>
+    <string name="action_practice_exam">Luyện đề &amp; Thẻ nhớ</string>
+    <string name="dashboard_empty_title">Chưa có dữ liệu học tập</string>
+    <string name="dashboard_empty_desc">Hãy thêm môn học và tải tài liệu cá nhân (PDF, DOCX, PPTX, TXT) lên để bắt đầu hỏi đáp AI, tóm tắt, thi thử và học Flashcard.</string>
+
+    <!-- Documents -->
+    <string name="documents_header">Tài liệu cá nhân</string>
+    <string name="documents_subtitle">Quản lý tài liệu theo môn học và theo dõi trạng thái xử lý RAG</string>
+    <string name="documents_empty_title">Chưa có tài liệu nào</string>
+    <string name="documents_empty_desc">Các tài liệu sau khi chọn từ thiết bị sẽ được kiểm tra định dạng, lưu cục bộ và đồng bộ xử lý RAG.</string>
+    <string name="btn_open_upload_guide">Chọn tài liệu từ thiết bị</string>
+
+    <!-- AI Chat -->
+    <string name="chat_header">Hỏi đáp Tài liệu – Core RAG</string>
+    <string name="chat_scope_empty">Phạm vi: Chưa có tài liệu hoàn tất xử lý (COMPLETED)</string>
+    <string name="chat_empty_title">Sẵn sàng tra cứu trên tài liệu của bạn</string>
+    <string name="chat_empty_desc">AI chỉ trả lời dựa trên nội dung tài liệu cá nhân đã tải lên và đính kèm trích dẫn trang rõ ràng.</string>
+    <string name="hint_ask_question">Nhập câu hỏi tiếng Việt về tài liệu…</string>
+    <string name="btn_send">Gửi</string>
+
+    <!-- Study Hub -->
+    <string name="study_header">Trung tâm Ôn tập &amp; Đánh giá</string>
+    <string name="study_subtitle">Tổng hợp kiến thức, làm đề kiểm tra và ghi nhớ bằng Flashcard</string>
+    <string name="card_summary_title">Tóm tắt Tài liệu</string>
+    <string name="card_summary_desc">Tóm tắt ngắn, chi tiết, gạch đầu dòng hoặc đề cương kèm nguồn tham chiếu.</string>
+    <string name="card_exam_title">Tạo Đề thi &amp; Kiểm tra</string>
+    <string name="card_exam_desc">Sinh câu hỏi trắc nghiệm, Đúng/Sai, tự luận từ tài liệu và chấm điểm tự động.</string>
+    <string name="card_flashcard_title">Học bằng Flashcard</string>
+    <string name="card_flashcard_desc">Tạo bộ thẻ ghi nhớ tự động hoặc thủ công, ôn tập lặp lại ngắt quãng.</string>
+    <string name="card_progress_title">Thống kê Tiến độ</string>
+    <string name="card_progress_desc">Theo dõi điểm trung bình, tỷ lệ câu đúng và các chủ đề cần ôn lại.</string>
+
+    <!-- Profile & Settings -->
+    <string name="profile_header">Hồ sơ cá nhân</string>
+    <string name="settings_title">Cài đặt hệ thống</string>
+    <string name="btn_open_settings">Mở Cài đặt ứng dụng</string>
+    <string name="btn_logout">Đăng xuất</string>
+    <string name="settings_server_section">Kết nối Backend (Môi trường phát triển)</string>
+    <string name="settings_notification_toggle">Bật nhắc nhở ôn tập hàng ngày</string>
+    <string name="settings_save_btn">Lưu cấu hình</string>
+    <string name="settings_reset_url_btn">Đặt lại mặc định Emulator (10.0.2.2)</string>
+    <string name="settings_clear_local_btn">Xóa bộ nhớ đệm &amp; phiên cục bộ</string>
+</resources>
